@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>M. Wsithupapansara — CV</title>
+  <style>
+    :root{--accent:#0b63d6;--muted:#666;--card-bg:#fff;--page-bg:#f4f7fb}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.4;margin:0;color:#222;background:var(--page-bg);padding:24px}
+    .container{max-width:900px;margin:0 auto}
+    .card{background:var(--card-bg);border-radius:12px;padding:28px;box-shadow:0 10px 30px rgba(20,30,60,0.08);display:grid;grid-template-columns:1fr 280px;gap:24px}
+    header{display:flex;flex-direction:column;gap:6px}
+    h1{margin:0;font-size:22px}
+    .contact{font-size:14px;color:var(--muted)}
+    .section{margin-top:12px}
+    .section h2{margin:0 0 10px 0;font-size:15px;color:var(--accent)}
+    .summary{background:#f7fbff;padding:12px;border-radius:8px;color:#123}
+    .list{list-style:none;padding:0;margin:0}
+    .list li{padding:6px 0;border-bottom:1px dashed #eee;font-size:14px}
+    .right{padding-left:12px;border-left:1px dashed #eee}
+    .skill-pill{display:inline-block;padding:6px 10px;margin:6px 6px 0 0;border-radius:999px;background:#f0f4ff;font-size:13px}
+    .download{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;border:none;cursor:pointer}
+    footer{margin-top:16px;color:var(--muted);font-size:13px}
+
+    /* print-friendly */
+    @media print{
+      body{background:white;padding:0}
+      .container{max-width:100%;padding:0}
+      .card{box-shadow:none;border-radius:0;grid-template-columns:1fr 300px}
+      .download{display:none}
+    }
+
+    /* responsive */
+    @media (max-width:760px){
+      .card{grid-template-columns:1fr}
+      .right{border-left:none;padding-left:0}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <div>
+        <strong style="font-size:13px;color:var(--muted)">Curriculum Vitae</strong>
+        <h1>M. Wsithupapansara</h1>
+        <div class="contact">Mathara, Sri Lanka · 0717973539 · <a href="mailto:sithupapansara@gmail.com">sithupapansara@gmail.com</a></div>
+      </div>
+      <div>
+        <button class="download" onclick="window.print()">Download / Print as PDF</button>
+      </div>
+    </div>
+
+    <div class="card" role="region" aria-label="CV content">
+      <main>
+        <section class="section">
+          <h2>Profile</h2>
+          <div class="summary">Motivated and dedicated student pursuing Software Engineering studies at NIBM. Passionate about programming, problem solving, and building software solutions. Seeking internships or entry-level opportunities to gain practical experience.</div>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <div>
+            <strong>Software Engineering Course</strong><br>
+            National Institute of Business Management (NIBM), Sri Lanka
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Experience</h2>
+          <ul class="list">
+            <li>
+              <strong>NIBM Assistant</strong>
+              <div style="font-size:13px;color:var(--muted)">Student assistant / volunteer role — supporting administrative and student activities</div>
+            </li>
+            <li>
+              <strong>Looking for first professional role</strong>
+              <div style="font-size:13px;color:var(--muted)">Open to internships and trainee positions in software development</div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Skills</h2>
+          <div>
+            <span class="skill-pill">Programming fundamentals</span>
+            <span class="skill-pill">Problem solving</span>
+            <span class="skill-pill">Communication</span>
+            <span class="skill-pill">Teamwork</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Languages</h2>
+          <ul class="list">
+            <li>Sinhala — Native</li>
+            <li>English — Fluent</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside class="right">
+        <section class="section">
+          <h2>Contact</h2>
+          <div class="contact">Phone: 0717973539<br>Email: <a href="mailto:sithupapansara@gmail.com">sithupapansara@gmail.com</a><br>Location: Mathara, Sri Lanka</div>
+        </section>
+
+        <section class="section">
+          <h2>Education (short)</h2>
+          <div style="font-size:14px">Software Engineering — NIBM</div>
+        </section>
+
+        <section class="section">
+          <h2>Availability</h2>
+          <div style="font-size:14px">Available for internships, part-time roles, and entry-level positions.</div>
+        </section>
+
+        <section class="section">
+          <h2>Notes</h2>
+          <div style="font-size:13px;color:var(--muted)">This CV is printable and designed to be saved as a PDF using the button above or your browser's Print → Save as PDF function.</div>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      Good luck with your applications — if you want changes (different style, colors, add projects, or export as DOCX), tell me which and I will update the file.
+    </footer>
+  </div>
+</body>
+</html>
